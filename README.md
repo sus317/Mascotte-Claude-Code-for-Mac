@@ -1,15 +1,14 @@
-# Mascotte-Claude-Code-for-Mac
-
+# 🐾 Mascotte
 
 <p align="center">
   <strong>A little desktop companion for your Mac.</strong>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Platform-macOS-black?logo=apple" alt="macOS" />
-  <img src="https://img.shields.io/badge/Language-Swift-orange?logo=swift" alt="Swift" />
-  <img src="https://img.shields.io/badge/Status-Development-blue" alt="Development" />
-  <img src="https://img.shields.io/badge/License-MIT-green" alt="MIT License" />
+  <img src="https://img.shields.io/badge/Platform-macOS-black?logo=apple" alt="Platform: macOS" />
+  <img src="https://img.shields.io/badge/Language-Swift-orange?logo=swift" alt="Language: Swift" />
+  <img src="https://img.shields.io/badge/Status-Development-blue" alt="Status: Development" />
+  <img src="https://img.shields.io/badge/License-MIT-green" alt="License: MIT" />
 </p>
 
 **Mascotte** is a cute animated desktop companion for macOS that lives on your desktop and reacts to your AI activity.
@@ -41,7 +40,8 @@ It can detect when supported AI tools are working and show it through its animat
 1. Clone this repository:
 
    ```bash
-   git clone https://github.com/sus317/Mascotte-Claude-Code-for-Mac.git
+   git clone https://github.com/sus317/Mascotte.git
+   ```
 
 2. Enter the project folder:
 
@@ -102,5 +102,3 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 <p align="center">
   Made with ❤️ and Swift.
 </p>
-
-
