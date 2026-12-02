@@ -41,8 +41,7 @@ It can detect when supported AI tools are working and show it through its animat
 1. Clone this repository:
 
    ```bash
-   git clone https://github.com/sus317/Mascotte.git
-   ```
+   git clone [https://github.com/sus317/Mascotte-Claude-Code-for-Mac.git]
 
 2. Enter the project folder:
 
