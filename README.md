@@ -1,11 +1,18 @@
 # Mascotte-Claude-Code-for-Mac
 
 
-\<p align="center">   \<strong>A little desktop companion for your Mac.\</strong> \</p>
+<p align="center">
+  <strong>A little desktop companion for your Mac.</strong>
+</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Platform-macOS-black?logo=apple](https://img.shields.io/badge/Platform-macOS-black?logo=apple)" />   \<img src="[https://img.shields.io/badge/Language-Swift-orange?logo=swift](https://img.shields.io/badge/Language-Swift-orange?logo=swift)" />   \<img src="[https://img.shields.io/badge/Status-Development-blue](https://img.shields.io/badge/Status-Development-blue)" />   \<img src="[https://img.shields.io/badge/License-MIT-green](https://img.shields.io/badge/License-MIT-green)" /> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Platform-macOS-black?logo=apple" alt="macOS" />
+  <img src="https://img.shields.io/badge/Language-Swift-orange?logo=swift" alt="Swift" />
+  <img src="https://img.shields.io/badge/Status-Development-blue" alt="Development" />
+  <img src="https://img.shields.io/badge/License-MIT-green" alt="MIT License" />
+</p>
 
- A cute animated desktop companion for macOS that lives on your desktop and reacts to your AI activity.
+**Mascotte** is a cute animated desktop companion for macOS that lives on your desktop and reacts to your AI activity.
 
 It can detect when supported AI tools are working and show it through its animations and behavior.
 
@@ -31,10 +38,10 @@ It can detect when supported AI tools are working and show it through its animat
 
 ### Build from source
 
-1. Download or clone this repository:
+1. Clone this repository:
 
    ```bash
-   git clone https://github.com/YOUR_USERNAME/Mascotte.git
+   git clone https://github.com/sus317/Mascotte.git
    ```
 
 2. Enter the project folder:
@@ -50,7 +57,7 @@ It can detect when supported AI tools are working and show it through its animat
    ./build.sh
    ```
 
-4. That's it! Mascotte.app will be compiled and launched automatically.
+4. Mascotte.app will be compiled and launched automatically.
 
 ## 🛠️ Technologies
 
@@ -73,19 +80,6 @@ Activity detection is based on local system information and does not require an 
 
 **Note:** Activity detection is approximate and may not recognize every AI interaction.
 
-## 📁 Project Structure
-
-```text
-Mascotte/
-├── Sources/
-│   ├── main.swift
-│   ├── Mascot.swift
-│   ├── Sprites.swift
-│   ├── AIMonitor.swift
-│   └── WindowTracker.swift
-└── build.sh
-```
-
 ## 🔒 Privacy
 
 Mascotte monitors local application activity and selected local session-file timestamps to estimate when supported AI tools are working.
@@ -102,10 +96,12 @@ It does not require an external AI API key.
 
 ## 📜 License
 
-This project is released under the MIT License.
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
 
 ---
 
-\<p align="center">
-&#x20; Made with ❤️ and Swift.
-\</p>
+<p align="center">
+  Made with ❤️ and Swift.
+</p>
+
+
