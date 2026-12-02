@@ -1,6 +1,11 @@
 # Mascotte-Claude-Code-for-Mac
 
-A cute animated desktop companion for macOS that lives on your desktop and reacts to your AI activity.
+
+\<p align="center">   \<strong>A little desktop companion for your Mac.\</strong> \</p>
+
+\<p align="center">   \<img src="[https://img.shields.io/badge/Platform-macOS-black?logo=apple](https://img.shields.io/badge/Platform-macOS-black?logo=apple)" />   \<img src="[https://img.shields.io/badge/Language-Swift-orange?logo=swift](https://img.shields.io/badge/Language-Swift-orange?logo=swift)" />   \<img src="[https://img.shields.io/badge/Status-Development-blue](https://img.shields.io/badge/Status-Development-blue)" />   \<img src="[https://img.shields.io/badge/License-MIT-green](https://img.shields.io/badge/License-MIT-green)" /> \</p>
+
+ A cute animated desktop companion for macOS that lives on your desktop and reacts to your AI activity.
 
 It can detect when supported AI tools are working and show it through its animations and behavior.
 
@@ -101,5 +106,6 @@ This project is released under the MIT License.
 
 ---
 
-
+\<p align="center">
 &#x20; Made with ❤️ and Swift.
+\</p>
